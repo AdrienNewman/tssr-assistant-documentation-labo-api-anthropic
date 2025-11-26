@@ -1,0 +1,14 @@
+[Unit]
+Description=Documentation Lab Assistant
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/doc-lab
+Environment="PATH=/opt/doc-lab/venv/bin"
+ExecStart=/opt/doc-lab/venv/bin/python3 /opt/doc-lab/app.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

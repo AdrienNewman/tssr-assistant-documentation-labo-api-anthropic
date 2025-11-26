@@ -1,0 +1,17 @@
+# Environnement virtuel Python
+venv/
+__pycache__/
+*.pyc
+
+# Fichiers sensibles
+.env
+*.log
+
+# Données utilisateur
+data/
+docs/
+
+# Fichiers système
+.DS_Store
+*.swp
+
